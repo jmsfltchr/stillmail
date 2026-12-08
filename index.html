@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillmail — a calm desktop Gmail client</title>
+<meta name="description" content="Stillmail is a calm desktop Gmail client: people first, notifications by topic, no unread counts.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="icon.svg" alt="">
+  <a href="./">Stillmail</a>
+  <nav><a href="privacy.html">Privacy policy</a></nav>
+</header>
+
+<main>
+  <h1>A calm desktop Gmail client</h1>
+  <p class="lede">Stillmail shows the people you correspond with first, groups notification mail by topic, and only asks for your attention when something is out of the ordinary. There is no unread count and nothing to clear.</p>
+
+  <figure>
+    <img src="home.png" alt="Stillmail's home view: conversations with people on the left, notification topics on the right" width="1440" height="920">
+    <figcaption>The home view: people first, notifications grouped by topic.</figcaption>
+  </figure>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>People.</strong> Every conversation with someone you have written to, newest first, showing how long they have been waiting for a reply.</li>
+    <li><strong>Notifications by topic.</strong> Automated mail is grouped by sender and subject pattern, so a hundred shipping updates become one line.</li>
+    <li><strong>Attention.</strong> New or rare topics, alarm words such as “overdue” or “suspended”, and unfamiliar senders are raised so they are not missed.</li>
+    <li><strong>Reading and writing.</strong> Read whole conversations, reply, and compose new mail. Links open in a private browser pane beside the message.</li>
+    <li><strong>Search.</strong> Find anything in your mail on your own computer.</li>
+  </ul>
+
+  <h2>How Stillmail uses your Google data</h2>
+  <div class="box">
+    <p>Stillmail is a desktop app that runs entirely on your computer. It talks to Google's APIs directly from your machine, and there is no Stillmail server: your mail, contacts and sign-in tokens are never sent to the developer or anyone else.</p>
+    <p>When you connect a Gmail account, Stillmail asks for:</p>
+    <ul>
+      <li><strong>Read your email</strong> (<code>gmail.readonly</code>), so it can show and search your mail.</li>
+      <li><strong>Send email on your behalf</strong> (<code>gmail.send</code>), only when you send a reply or new message, or confirm an unsubscribe request.</li>
+      <li><strong>See your contacts and the people you have emailed</strong> (<code>contacts.readonly</code>, <code>contacts.other.readonly</code>), only to show contact photos next to messages.</li>
+    </ul>
+    <p>Stillmail never archives, labels, marks as read or deletes anything in your Gmail. Read the <a href="privacy.html">privacy policy</a> for the full details.</p>
+  </div>
+
+  <figure>
+    <img src="reader.png" alt="Reading a conversation in Stillmail" width="1440" height="920" loading="lazy">
+    <figcaption>Reading a conversation.</figcaption>
+  </figure>
+</main>
+
+<footer>
+  Stillmail · <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/jmsfltchr/stillmail/issues">Contact and support</a>
+</footer>
+</body>
+</html>
